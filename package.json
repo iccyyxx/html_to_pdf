@@ -1,0 +1,30 @@
+{
+  "name": "distinct-pdf-generator-service",
+  "version": "1.0.0",
+  "description": "独立的PDF生成服务，使用Puppeteer将网页转换为PDF",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "pdf",
+    "puppeteer",
+    "html-to-pdf",
+    "express",
+    "web-service"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2",
+    "puppeteer": "^23.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
